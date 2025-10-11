@@ -1,0 +1,58 @@
+class StudentGradesAnalyzer:
+    def __init__(self):
+        self.students = []
+
+    def add_student(self, student_id, name, subject, 
+    
+        if 0 <= grade <= 100:
+            self.students.append({
+                'student_id': student_id,
+                'name': name,
+                'subject': subject,
+                'grade': grade
+            })
+            print(f"Student {name} added successfully!")
+        else:
+            print("Grade must be between 0 and 100.")
+
+    def calculate_statistics(self):
+        if not self.students:
+            print("No student records available.")
+            return
+
+        total_grades = sum(student['grade'] for student in self.students)
+        average_grade = total_grades / len(self.students)
+        highest_grade = max(student['grade'] for student in self.students)
+        lowest_grade = min(student['grade'] for student in self.students)
+
+        print(f"Total Students: {len(self.students)}")
+        print(f"Average Grade: {average_grade:.2f}")
+        print(f"Highest Grade: {highest_grade}")
+        print(f"Lowest Grade: {lowest_grade}")
+
+def main():
+    analyzer = StudentGradesAnalyzer()
+
+    while True:
+        print("\nStudent Grades Analysis")
+        print("1. Add Student")
+        print("2. Show Statistics")
+        print("3. Exit")
+        choice = input("Choose an option: ")
+
+        if choice == '1':
+            student_id = input("Enter Student ID: ")
+            name = input("Enter Student Name: ")
+            subject = input("Enter Subject: ")
+            grade = float(input("Enter Grade (0-100): "))
+            analyzer.add_student(student_id, name, subject, grade)
+        elif choice == '2':
+            analyzer.calculate_statistics()
+        elif choice == '3':
+            print("Exiting the program.")
+            break
+        else:
+            print("Invalid choice. Please try again.")
+
+if __name__ == "__main__":
+    main()
