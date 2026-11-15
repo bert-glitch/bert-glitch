@@ -1,64 +1,122 @@
-# Welcome to my GitHub Profile <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
+
+# Junbert Inagong 👋
+### Aspiring Data Analyst | BS Information Systems Student
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=F75C7E&center=true&vCenter=true&random=false&width=600&height=100&lines=Full+Stack+Developer;UI%2FUX+Designer;Open+Source+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
-  </a>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Learning+Python+and+SQL;Exploring+Data+Analytics;Turning+Data+into+Insights" alt="Typing SVG" />
+
 </div>
 
-<img align="right" alt="Coding" width="400" src="https://i.imgur.com/nMZJSZF.gif">
+---
 
-## About Me 🚀
+## About Me
 
-- 🔭 I'm currently working on **[Your Current Project]**
-- 🌱 I'm currently learning **[Technology/Skill]**
-- 👯 I'm looking to collaborate on **[Interesting Area]**
-- 👨‍💻 All of my projects are available at **[Your Portfolio]**
-- 💬 Ask me about **[Your Expertise Areas]**
-- 📫 How to reach me: **[Your Email]**
+I'm a Bachelor of Science in Information Systems student passionate about technology, databases, and data analytics.
 
-## Skills & Tools 🛠️
+I'm currently developing my programming and analytical skills, with a focus on using data to discover insights and solve real-world problems.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,html,css,tailwind,git,docker,figma&perline=6" />
+- 🎓 BS Information Systems Student
+- 📊 Aspiring Data Analyst
+- 🐍 Learning Python
+- 🗄️ Practicing SQL and MySQL
+- 🔍 Interested in Data Analysis and Visualization
+- 🌱 Always learning and improving
+
+---
+
+## Technical Skills & Tools
+
+**Programming Languages**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python" height="45" alt="Python" />
 </div>
 
-## GitHub Stats 📊
+**Database Management**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOURUSERNAME&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" alt="GitHub Trophies" />
-</p>
-
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOURUSERNAME&layout=compact&theme=radical"/>
-  </a>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" height="45" alt="MySQL and SQLite" />
 </div>
 
-## Let's Connect 🌐
+**Development Tools**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,html,css" height="45" alt="Development Tools" />
+</div>
+
+**Currently Exploring**
+
+- Microsoft Excel
+- Python Pandas and NumPy
+- Data Cleaning and Preparation
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Power BI
+
+---
+
+## Featured Projects
+
+### 01. FairShare – Group Expense Splitting System
+
+A database-driven application designed to manage group expenses, calculate individual shares, and track settlements.
+
+**Technologies:** Python · Flask · MySQL
+
+### 02. Patient Record Management System
+
+A Python-based application designed to organize and manage patient records while practicing programming fundamentals.
+
+**Technologies:** Python
+
+---
+
+## Learning Roadmap
+
+- [x] Python Programming Fundamentals
+- [x] SQL Fundamentals
+- [x] Relational Database Management
+- [ ] Advanced SQL Queries
+- [ ] Excel for Data Analysis
+- [ ] Python for Data Analysis
+- [ ] Pandas and NumPy
+- [ ] Data Cleaning and Preparation
+- [ ] Exploratory Data Analysis
+- [ ] Data Visualization
+- [ ] Power BI
+- [ ] Real-World Data Analytics Projects
+
+---
+
+## GitHub Statistics
 
 <div align="center">
-  <a href="https://linkedin.com/in/YOURUSERNAME">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bert-glitch&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bert-glitch&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
+
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+  <a href="https://github.com/bert-glitch">
+    <img src="https://img.shields.io/badge/GitHub-bert--glitch-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://twitter.com/YOURUSERNAME">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOURUSERNAME/YOURUSERNAME/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOURUSERNAME&label=Profile%20views&color=ff69b4&style=for-the-badge" alt="Profile Views" />
+  **Building skills. Exploring data. Creating insights.**
+
+  *One step at a time.*
+
 </div>
